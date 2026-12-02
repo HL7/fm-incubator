@@ -8,6 +8,7 @@ The project is currently XML-first (resource definitions and examples are author
 
 The current incubator content includes:
 
+- Contract
 - EnrollmentRequest
 - EnrollmentResponse
 - Invoice
