@@ -4,8 +4,75 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
+<artifact id="Contract/C-2121" key="Contract-C-2121" name="42 CFR Part 2 Consent Directive Example"/>
 <artifact id="Organization/example-benefits-administrator" key="Organization-example-benefits-administrator" name="Benefits Administrator Example"/>
 <artifact id="CodeSystem/enrollment-outcome" key="CodeSystem-enrollment-outcome" name="Claim Processing Codes"/>
+<artifact id="ValueSet/consent-content-class" key="ValueSet-consent-content-class" name="Consent Content Class"/>
+<artifact id="ValueSet/valueset-consent-content-code" key="ValueSet-valueset-consent-content-code" name="Consent Content Codes"/>
+<artifact id="Contract/pcd-example-notLabs" key="Contract-pcd-example-notLabs" name="Consent Directive Withholding Laboratory Records Example"/>
+<artifact id="Contract/pcd-example-notAuthor" key="Contract-pcd-example-notAuthor" name="Consent Directive Withholding Records by Author Example"/>
+<artifact id="Contract/pcd-example-notThem" key="Contract-pcd-example-notThem" name="Consent Directive Withholding Records from a Practitioner Example"/>
+<artifact id="Contract/pcd-example-notOrg" key="Contract-pcd-example-notOrg" name="Consent Directive Withholding Records from an Organization Example"/>
+<artifact id="Contract/pcd-example-notThis" key="Contract-pcd-example-notThis" name="Consent Directive Withholding a Specific Order and Results Example"/>
+<artifact id="StructureDefinition/Contract" key="StructureDefinition-Contract" name="Contract"/>
+<artifact id="ValueSet/contract-action" key="ValueSet-contract-action" name="Contract Action Codes"/>
+<artifact id="CodeSystem/contract-action-status" key="CodeSystem-contract-action-status" name="Contract Action Status"/>
+<artifact id="ValueSet/contract-actorrole" key="ValueSet-contract-actorrole" name="Contract Actor Role Codes"/>
+<artifact id="CodeSystem/asset-availability" key="CodeSystem-asset-availability" name="Contract Asset Availability"/>
+<artifact id="CodeSystem/contract-asset-context" key="CodeSystem-contract-asset-context" name="Contract Asset Context"/>
+<artifact id="CodeSystem/contract-asset-scope" key="CodeSystem-contract-asset-scope" name="Contract Asset Scope"/>
+<artifact id="CodeSystem/contract-asset-subtype" key="CodeSystem-contract-asset-subtype" name="Contract Asset Subtype"/>
+<artifact id="CodeSystem/contract-asset-type" key="CodeSystem-contract-asset-type" name="Contract Asset Type"/>
+<artifact id="ValueSet/contract-content-derivative" key="ValueSet-contract-content-derivative" name="Contract Content Derivation Codes"/>
+<artifact id="CodeSystem/contract-data-meaning" key="CodeSystem-contract-data-meaning" name="Contract Data Meaning"/>
+<artifact id="ValueSet/contract-data-meaning" key="ValueSet-contract-data-meaning" name="Contract Data Meaning ValueSet"/>
+<artifact id="CodeSystem/contract-decision-mode" key="CodeSystem-contract-decision-mode" name="Contract Decision Mode"/>
+<artifact id="CodeSystem/contract-definition-subtype" key="CodeSystem-contract-definition-subtype" name="Contract Definition Subtype"/>
+<artifact id="CodeSystem/contract-definition-type" key="CodeSystem-contract-definition-type" name="Contract Definition Type"/>
+<artifact id="CodeSystem/contract-expiration-type" key="CodeSystem-contract-expiration-type" name="Contract Expiration Type"/>
+<artifact id="CodeSystem/contract-legalstate" key="CodeSystem-contract-legalstate" name="Contract Legal State"/>
+<artifact id="CodeSystem/contract-party-role" key="CodeSystem-contract-party-role" name="Contract Party Role"/>
+<artifact id="CodeSystem/contract-publicationstatus" key="CodeSystem-contract-publicationstatus" name="Contract Publication Status"/>
+<artifact id="ValueSet/contract-actionstatus" key="ValueSet-contract-actionstatus" name="Contract Resource Action Status codes"/>
+<artifact id="ValueSet/asset-availability" key="ValueSet-asset-availability" name="Contract Resource Asset Availiability codes"/>
+<artifact id="ValueSet/contract-assetcontext" key="ValueSet-contract-assetcontext" name="Contract Resource Asset Context codes"/>
+<artifact id="ValueSet/contract-assetscope" key="ValueSet-contract-assetscope" name="Contract Resource Asset Scope codes"/>
+<artifact id="ValueSet/contract-assetsubtype" key="ValueSet-contract-assetsubtype" name="Contract Resource Asset Sub-Type codes"/>
+<artifact id="ValueSet/contract-assettype" key="ValueSet-contract-assettype" name="Contract Resource Asset Type codes"/>
+<artifact id="ValueSet/contract-decision-mode" key="ValueSet-contract-decision-mode" name="Contract Resource Decision Mode codes"/>
+<artifact id="ValueSet/contract-definition-subtype" key="ValueSet-contract-definition-subtype" name="Contract Resource Definition Subtype codes"/>
+<artifact id="ValueSet/contract-definition-type" key="ValueSet-contract-definition-type" name="Contract Resource Definition Type codes"/>
+<artifact id="ValueSet/contract-expiration-type" key="ValueSet-contract-expiration-type" name="Contract Resource Expiration Type codes"/>
+<artifact id="ValueSet/contract-legalstate" key="ValueSet-contract-legalstate" name="Contract Resource Legal State codes"/>
+<artifact id="ValueSet/contract-party-role" key="ValueSet-contract-party-role" name="Contract Resource Party Role codes"/>
+<artifact id="ValueSet/contract-publicationstatus" key="ValueSet-contract-publicationstatus" name="Contract Resource Publication Status codes"/>
+<artifact id="ValueSet/contract-scope" key="ValueSet-contract-scope" name="Contract Resource Scope codes ValueSet"/>
+<artifact id="ValueSet/contract-security-category" key="ValueSet-contract-security-category" name="Contract Resource Security Category ValueSet"/>
+<artifact id="ValueSet/contract-security-classification" key="ValueSet-contract-security-classification" name="Contract Resource Security Classification ValueSet"/>
+<artifact id="ValueSet/contract-security-control" key="ValueSet-contract-security-control" name="Contract Resource Security Control codes"/>
+<artifact id="ValueSet/contract-status" key="ValueSet-contract-status" name="Contract Resource Status Codes"/>
+<artifact id="CodeSystem/contract-scope" key="CodeSystem-contract-scope" name="Contract Scope"/>
+<artifact id="CodeSystem/contract-security-category" key="CodeSystem-contract-security-category" name="Contract Security Category"/>
+<artifact id="CodeSystem/contract-security-classification" key="CodeSystem-contract-security-classification" name="Contract Security Classification"/>
+<artifact id="CodeSystem/contract-security-control" key="CodeSystem-contract-security-control" name="Contract Security Control"/>
+<artifact id="ValueSet/contract-signer-type" key="ValueSet-contract-signer-type" name="Contract Signer Type Codes"/>
+<artifact id="CodeSystem/contract-status" key="CodeSystem-contract-status" name="Contract Status"/>
+<artifact id="ValueSet/contract-subtype" key="ValueSet-contract-subtype" name="Contract Subtype Codes"/>
+<artifact id="ValueSet/contract-term-subtype" key="ValueSet-contract-term-subtype" name="Contract Term Subtype Codes"/>
+<artifact id="ValueSet/contract-term-type" key="ValueSet-contract-term-type" name="Contract Term Type Codes"/>
+<artifact id="ValueSet/valueset-contract-actionreason" key="ValueSet-valueset-contract-actionreason" name="Contract Type Codes"/>
+<artifact id="ValueSet/contract-type" key="ValueSet-contract-type" name="Contract Type Codes ValueSet"/>
+<artifact id="List/Contract-examples" key="List-Contract-examples" name="Contract-examples"/>
+<artifact id="SearchParameter/Contract-authority" key="SearchParameter-Contract-authority" name="ContractAuthoritySearchParam"/>
+<artifact id="SearchParameter/Contract-domain" key="SearchParameter-Contract-domain" name="ContractDomainSearchParam"/>
+<artifact id="SearchParameter/Contract-identifier" key="SearchParameter-Contract-identifier" name="ContractIdentifierSearchParam"/>
+<artifact id="SearchParameter/Contract-instantiates" key="SearchParameter-Contract-instantiates" name="ContractInstantiatesSearchParam"/>
+<artifact id="SearchParameter/Contract-issued" key="SearchParameter-Contract-issued" name="ContractIssuedSearchParam"/>
+<artifact id="SearchParameter/Contract-patient" key="SearchParameter-Contract-patient" name="ContractPatientSearchParam"/>
+<artifact id="SearchParameter/Contract-signer" key="SearchParameter-Contract-signer" name="ContractSignerSearchParam"/>
+<artifact id="SearchParameter/Contract-status" key="SearchParameter-Contract-status" name="ContractStatusSearchParam"/>
+<artifact id="SearchParameter/Contract-subject" key="SearchParameter-Contract-subject" name="ContractSubjectSearchParam"/>
+<artifact id="SearchParameter/Contract-url" key="SearchParameter-Contract-url" name="ContractUrlSearchParam"/>
 <artifact id="ValueSet/enrollment-outcome" key="ValueSet-enrollment-outcome" name="Enrollment Outcome"/>
 <artifact id="StructureDefinition/EnrollmentRequest" key="StructureDefinition-EnrollmentRequest" name="Enrollment Request"/>
 <artifact id="EnrollmentRequest/22345" key="EnrollmentRequest-22345" name="Enrollment Request Example"/>
@@ -24,6 +91,7 @@
 <artifact id="InsurancePlan/example1" key="InsurancePlan-example1" name="HL7 Staff Insurance Plan Example"/>
 <artifact id="InsuranceProduct/example1" key="InsuranceProduct-example1" name="HL7 Staff Insurance Product Example"/>
 <artifact id="Organization/example-health-insurance" key="Organization-example-health-insurance" name="Health Insurance Company Example"/>
+<artifact id="Contract/INS-101" key="Contract-INS-101" name="Health Insurance Policy Contract Example"/>
 <artifact id="InsuranceProduct/example" key="InsuranceProduct-example" name="Individual Medical Insurance Product Example"/>
 <artifact id="StructureDefinition/InsurancePlan" key="StructureDefinition-InsurancePlan" name="Insurance Plan"/>
 <artifact id="ValueSet/insuranceplan-type" key="ValueSet-insuranceplan-type" name="Insurance Plan Type"/>
@@ -70,6 +138,7 @@
 <artifact id="ValueSet/insuranceproduct-applicability" key="ValueSet-insuranceproduct-applicability" name="Product Benefit Cost Applicability"/>
 <artifact id="InsurancePlan/example" key="InsurancePlan-example" name="Silver Individual Insurance Plan Example"/>
 <artifact id="InsurancePlan/example-onc" key="InsurancePlan-example-onc" name="Standard Insurance Plan Example"/>
+<artifact id="Contract/C-123" key="Contract-C-123" name="Vehicle Valuation Contract Example"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="artifacts" name="Artifacts Summary"/>

@@ -45,6 +45,7 @@ parameters:
     - input/resources/insuranceplan
     - input/resources/insuranceproduct
     - input/resources/examples
+    - input/resources/contract
   special-url-base: http://hl7.org/fhir
   additional-resource: 
     - input/resources/invoice/StructureDefinition-Invoice.xml
@@ -52,6 +53,7 @@ parameters:
     - input/resources/enrollmentresponse/StructureDefinition-EnrollmentResponse.xml
     - input/resources/insuranceplan/StructureDefinition-InsurancePlan.xml
     - input/resources/insuranceproduct/StructureDefinition-InsuranceProduct.xml
+    - input/resources/contract/StructureDefinition-Contract.xml
 
 pages:
   index.md:
@@ -93,6 +95,30 @@ resources:
   Invoice/example:
     name: Invoice Example
     description: Issued patient invoice identifying a cardiologist participant and cardiology department issuer, with totals of EUR 40 net and EUR 48 gross.
+  Contract/C-123:
+    name: Vehicle Valuation Contract Example
+    description: Fictional contract illustrating an offer, a vehicle valued at CAD 200, and attachments for rules and legally binding content.
+  Contract/C-2121:
+    name: 42 CFR Part 2 Consent Directive Example
+    description: Fictional opt-in consent directive illustrating sharing of restricted health information between a community mental health clinic and a healthcare system, with sender and recipient roles, a patient signature, and a linked consent form.
+  Contract/INS-101:
+    name: Health Insurance Policy Contract Example
+    description: Fictional health insurance policy illustrating nested terms for eligible providers, payment responsibilities, copayments, deductibles, out-of-pocket limits, and medical services.
+  Contract/pcd-example-notAuthor:
+    name: Consent Directive Withholding Records by Author Example
+    description: Fictional consent directive illustrating a patient's request to withhold disclosure of all health information authored by a specified organization or service delivery location.
+  Contract/pcd-example-notLabs:
+    name: Consent Directive Withholding Laboratory Records Example
+    description: Fictional consent directive illustrating a patient's request to withhold disclosure of laboratory orders and results from all providers, using terms for ServiceRequest and DiagnosticReport resources.
+  Contract/pcd-example-notOrg:
+    name: Consent Directive Withholding Records from an Organization Example
+    description: Fictional consent directive illustrating a patient's request to withhold disclosure of health information to a specified provider organization.
+  Contract/pcd-example-notThem:
+    name: Consent Directive Withholding Records from a Practitioner Example
+    description: Fictional consent directive illustrating a patient's request to withhold disclosure of health information to a specified nurse, with a patient signature.
+  Contract/pcd-example-notThis:
+    name: Consent Directive Withholding a Specific Order and Results Example
+    description: Fictional consent directive illustrating a patient's request to withhold disclosure of a specific laboratory order and its results or related records, referencing ServiceRequest/lipid.
 
 menu:
   Home: index.html
