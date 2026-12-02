@@ -11,6 +11,7 @@
   <title value="Contract Data Meaning"/>
   <experimental value="true"/>
   <description value="ContractDataMeaning"/>
+  <caseSensitive value="true"/>
   <content value="complete"/>
   <concept>
     <code value="instance"/>
